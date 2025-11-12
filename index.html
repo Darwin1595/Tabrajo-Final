@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tienda Final - Proyecto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header class="site-header">
+    <h1>Tienda Temu</h1>
+    <form id="login-form" class="login-form">
+  
+  <input type="text" id="username" placeholder="mor_2314 " required />
+  <input type="password" id="password" placeholder="83r5^_" required />
+  <button type="submit">Aceptar</button>
+  <span id="login-status"></span>
+</form>
+
+</header>
+
+<main class="layout">
+    <section id="catalogo" class="catalogo">
+        <h2>Catálogo de Productos</h2>
+        <div id="catalogo-productos" class="grid"></div>
+    </section>
+
+    <aside id="carrito" class="carrito">
+        <h2>Carrito</h2>
+        <div id="carrito-items"></div>
+        <div id="carrito-total" class="carrito-total">Total: $0.00</div>
+        <button id="vaciar-carrito" class="btn-vaciar">Vaciar carrito</button>
+    </aside>
+</main>
+
+<footer class="site-footer">
+    <small>Proyecto final API</small>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
